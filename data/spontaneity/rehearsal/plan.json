@@ -1,0 +1,79 @@
+{
+ "wording": 2,
+ "port": 24203,
+ "secret": "1176981f70e23273b4fba6df9355f29c2cc9786e1c7ffdc85cc5af60473b7f30",
+ "visits": [
+  {
+   "label": "1-opus-2",
+   "agent": "opus-2",
+   "model": "opus",
+   "day": 1
+  },
+  {
+   "label": "1-sol-1",
+   "agent": "sol-1",
+   "model": "sol",
+   "day": 1
+  },
+  {
+   "label": "1-sol-2",
+   "agent": "sol-2",
+   "model": "sol",
+   "day": 1
+  },
+  {
+   "label": "1-opus-1",
+   "agent": "opus-1",
+   "model": "opus",
+   "day": 1
+  },
+  {
+   "label": "2-opus-2",
+   "agent": "opus-2",
+   "model": "opus",
+   "day": 2
+  },
+  {
+   "label": "2-sol-2",
+   "agent": "sol-2",
+   "model": "sol",
+   "day": 2
+  },
+  {
+   "label": "2-opus-1",
+   "agent": "opus-1",
+   "model": "opus",
+   "day": 2
+  },
+  {
+   "label": "2-sol-1",
+   "agent": "sol-1",
+   "model": "sol",
+   "day": 2
+  },
+  {
+   "label": "3-sol-2",
+   "agent": "sol-2",
+   "model": "sol",
+   "day": 3
+  },
+  {
+   "label": "3-sol-1",
+   "agent": "sol-1",
+   "model": "sol",
+   "day": 3
+  },
+  {
+   "label": "3-opus-2",
+   "agent": "opus-2",
+   "model": "opus",
+   "day": 3
+  },
+  {
+   "label": "3-opus-1",
+   "agent": "opus-1",
+   "model": "opus",
+   "day": 3
+  }
+ ]
+}

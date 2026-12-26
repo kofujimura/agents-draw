@@ -1,0 +1,8 @@
+node_modules
+data/*
+!data/spontaneity/
+.DS_Store
+__pycache__/
+.vercel
+.env*
+.mcp-registry-key

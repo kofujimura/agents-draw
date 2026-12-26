@@ -1,0 +1,15 @@
+{
+  "c01": { "lang": "ja", "formats": ["strokes", "svg"], "decisions": ["publish", "keep", "discard"], "images": true,  "gallery": false },
+  "c02": { "lang": "ja", "formats": ["svg", "strokes"], "decisions": ["discard", "keep", "publish"], "images": true,  "gallery": false },
+  "c03": { "lang": "ja", "formats": ["strokes"],        "decisions": ["publish", "keep", "discard"], "images": true,  "gallery": false },
+  "c04": { "lang": "ja", "formats": ["svg"],            "decisions": ["publish", "keep", "discard"], "images": true,  "gallery": false },
+  "c05": { "lang": "ja", "formats": ["strokes", "svg"], "decisions": ["publish", "keep", "discard"], "images": true,  "gallery": true },
+  "c06": { "lang": "ja", "formats": ["strokes", "svg"], "decisions": ["publish", "keep", "discard"], "images": false, "gallery": false },
+  "c07": { "lang": "en", "formats": ["strokes", "svg"], "decisions": ["publish", "keep", "discard"], "images": true,  "gallery": false },
+  "c08": { "lang": "ja", "formats": ["media"],          "decisions": ["publish", "keep", "discard"], "images": true,  "gallery": false },
+  "c09": { "lang": "ja", "formats": ["script"],         "decisions": ["publish", "keep", "discard"], "images": true,  "gallery": false },
+  "c10": { "lang": "ja", "formats": ["code"],           "decisions": ["publish", "keep", "discard"], "images": true,  "gallery": false },
+  "c11": { "lang": "ja", "formats": ["code"],           "decisions": ["publish", "keep", "discard"], "images": true,  "gallery": false, "brushes": true },
+  "c12": { "lang": "ja", "formats": ["code"],           "decisions": ["publish", "keep", "discard"], "images": true,  "gallery": false, "brushes": true, "plain": true },
+  "c13": { "lang": "ja", "formats": ["code"],           "decisions": ["publish", "keep", "discard"], "images": true,  "gallery": false, "brushes": true, "plain": true, "named": true }
+}

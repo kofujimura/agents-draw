@@ -1,0 +1,44 @@
+{
+ "wording": 2,
+ "site": "2026-12-23.30",
+ "port": 38446,
+ "secret": "c7d005517eaa5a364c27678a70e8261fe03c5730ca034d4b98253ae553859c84",
+ "visits": [
+  {
+   "label": "1-sol-1",
+   "agent": "sol-1",
+   "model": "sol",
+   "day": 1
+  },
+  {
+   "label": "1-sol-2",
+   "agent": "sol-2",
+   "model": "sol",
+   "day": 1
+  },
+  {
+   "label": "2-sol-1",
+   "agent": "sol-1",
+   "model": "sol",
+   "day": 2
+  },
+  {
+   "label": "2-sol-2",
+   "agent": "sol-2",
+   "model": "sol",
+   "day": 2
+  },
+  {
+   "label": "3-sol-1",
+   "agent": "sol-1",
+   "model": "sol",
+   "day": 3
+  },
+  {
+   "label": "3-sol-2",
+   "agent": "sol-2",
+   "model": "sol",
+   "day": 3
+  }
+ ]
+}

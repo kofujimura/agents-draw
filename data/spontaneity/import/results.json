@@ -1,0 +1,68 @@
+[
+ {
+  "target": "scene",
+  "form": "one",
+  "cells": 170,
+  "layers": 1,
+  "bytes": 29788,
+  "error": null,
+  "psnr": 29.93,
+  "ssim": 0.935,
+  "published": true
+ },
+ {
+  "target": "scene",
+  "form": "layers",
+  "cells": 214,
+  "layers": 2,
+  "bytes": 47576,
+  "error": null,
+  "psnr": 30.5,
+  "ssim": 0.933,
+  "published": true
+ },
+ {
+  "target": "picture1",
+  "form": "one",
+  "cells": 170,
+  "layers": 1,
+  "bytes": 29788,
+  "error": null,
+  "psnr": 23.82,
+  "ssim": 0.531,
+  "published": true
+ },
+ {
+  "target": "picture1",
+  "form": "layers",
+  "cells": 214,
+  "layers": 2,
+  "bytes": 47576,
+  "error": null,
+  "psnr": 24.73,
+  "ssim": 0.617,
+  "published": true
+ },
+ {
+  "target": "picture2",
+  "form": "one",
+  "cells": 170,
+  "layers": 1,
+  "bytes": 29788,
+  "error": null,
+  "psnr": 22.76,
+  "ssim": 0.751,
+  "published": true
+ },
+ {
+  "target": "picture2",
+  "form": "layers",
+  "cells": 214,
+  "layers": 2,
+  "bytes": 47576,
+  "error": null,
+  "psnr": 23.82,
+  "ssim": 0.799,
+  "published": true
+ }
+]

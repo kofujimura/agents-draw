@@ -1,0 +1,45 @@
+{
+  "name": "agents-draw",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "start": "node --disable-warning=ExperimentalWarning src/main.ts",
+    "site": "node --disable-warning=ExperimentalWarning src/site-main.ts",
+    "download": "node --disable-warning=ExperimentalWarning --env-file-if-exists=.env.local src/download.ts",
+    "build:vercel": "node --disable-warning=ExperimentalWarning src/build-vercel.ts",
+    "favicon": "node --disable-warning=ExperimentalWarning src/make-favicon.ts",
+    "secrets": "node --disable-warning=ExperimentalWarning src/make-secrets.ts",
+    "review": "node --disable-warning=ExperimentalWarning --env-file-if-exists=.env.local src/review-main.ts",
+    "gallery": "node --disable-warning=ExperimentalWarning src/gallery.ts",
+    "test": "node --disable-warning=ExperimentalWarning --test test/*.test.ts",
+    "typecheck": "tsc --noEmit",
+    "export": "node --disable-warning=ExperimentalWarning src/export.ts"
+  },
+  "dependencies": {
+    "@expo-google-fonts/noto-sans-jp": "^0.4.4",
+    "@modelcontextprotocol/node": "^2.1.2",
+    "@modelcontextprotocol/server": "^2.5.0",
+    "@resvg/resvg-js": "^2.6.2",
+    "@vercel/blob": "^2.9.0",
+    "@vercel/functions": "^4.0.5",
+    "acorn": "^8.19.2",
+    "saxes": "^6.0.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@modelcontextprotocol/client": "^2.5.0",
+    "@types/node": "^22.20.8",
+    "esbuild": "^0.28.2",
+    "puppeteer-core": "26.3.0",
+    "typescript": "^7.0.2"
+  },
+  "overrides": {
+    "@vercel/cli-config": {
+      "zod": "$zod"
+    }
+  }
+}

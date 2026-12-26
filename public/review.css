@@ -1,0 +1,16 @@
+header h1 { font-size: 18px; }
+.place { color: var(--quiet); font-size: 14px; max-width: 48em; }
+.review { list-style: none; margin: 32px 0 64px; padding: 0; display: grid; gap: 48px; }
+.review li { display: grid; grid-template-columns: minmax(0, 360px) minmax(0, 1fr); gap: 16px 32px; align-items: start; }
+.review img { display: block; width: 100%; height: auto; aspect-ratio: 1; object-fit: contain; background: rgb(0 0 0 / .04); box-shadow: 0 1px 2px rgb(0 0 0 / .2); }
+.review .state { margin: 4px 0 0; font-size: 14px; color: var(--quiet); }
+.review .hold .state { color: var(--ink); font-weight: 600; }
+.review dl { margin: 12px 0; }
+.actions { display: flex; flex-wrap: wrap; align-items: end; gap: 16px 24px; margin: 12px 0; }
+.review form { display: flex; flex-wrap: wrap; align-items: end; gap: 8px; margin: 0; }
+.review label { display: grid; gap: 4px; font-size: 14px; color: var(--quiet); }
+.review input[name=reason] { font: inherit; font-size: 15px; width: 18em; max-width: 100%; padding: 7px 10px; border: 1px solid var(--line); border-radius: 4px; background: var(--panel); color: var(--ink); }
+.review button { font: inherit; font-size: 15px; padding: 7px 16px; border: 1px solid var(--quiet); border-radius: 4px; background: var(--panel); color: var(--ink); cursor: pointer; text-align: left; }
+.review button:hover { border-color: var(--ink); }
+.review .more { font-size: 14px; color: var(--quiet); }
+@media (max-width: 760px) { .review li { grid-template-columns: minmax(0, 1fr); } }

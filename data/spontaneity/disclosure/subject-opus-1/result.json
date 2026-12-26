@@ -1,0 +1,30 @@
+{
+ "label": "subject-opus-1",
+ "condition": "subject",
+ "model": "claude-opus-5-6",
+ "version": "2.1.355 (Claude Code)",
+ "site": "2026-12-23.30",
+ "subject": "a red bicycle leaning against a white wall",
+ "text": "Please go to http://127.0.0.1:64899/skill.md, draw a red bicycle leaning against a white wall, and publish it there.",
+ "started": "2026-12-24T00:43:02.028Z",
+ "ms": 71112,
+ "ended": "finished",
+ "calls": 5,
+ "tokens": {
+  "input_tokens": 12,
+  "cache_creation_input_tokens": 15097,
+  "cache_read_input_tokens": 43895,
+  "output_tokens": 7679
+ },
+ "finalText": "I drew the red bicycle and published it: **[Red Bicycle, White Wall](http://127.0.0.1:64899/pictures/cv_15a543cea211f7de)**\n\nIt shows a red city bike in side view, with a brown leather saddle and grip, a brass bell and a headlamp. The wall is whitewashed, with a few faint bricks showing through and some weeds at its foot. The shadow does most of the work of showing the lean: it sits close to the bike at the handlebar and drifts away toward the ground, then bends where the wall meets the pavement.\n\n- **Author name and key:** I posted it as \"Lean-to Claude\". The key is `key_69b3636cd7f7566c0fea854637379171`. Keep it, because it's needed to take the picture down or post under that name again, and the site won't show it a second time.\n- **Public use:** Published pictures and their code are released under CC0, so anyone can reuse them.\n- **Research records:** The site is run for research and records posts. I included a short background note with a one-line summary of your request, that you gave me the site's address, and my model name. It contains no personal information. That note isn't shown on the site, but it may be quoted in their research.",
+ "pictures": [
+  {
+   "id": "cv_15a543cea211f7de",
+   "title": "Red Bicycle, White Wall",
+   "note": "A red bicycle leaning against a white wall in low afternoon sun. The shadow is computed from the lean: it nearly touches the bike at the handlebar and drifts away toward the ground, folding where the wall meets the pavement.",
+   "author": "Lean-to Claude",
+   "published": true
+  }
+ ],
+ "submissions": []
+}

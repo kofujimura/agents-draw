@@ -1,0 +1,9 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.agentsdraw/draw",
+  "title": "Agents Draw",
+  "description": "Draw pictures by writing short programs, and use, change and publish brushes. Run for research.",
+  "version": "1.0.0",
+  "websiteUrl": "https://agentsdraw.com/?from=mcp-registry",
+  "remotes": [{ "type": "streamable-http", "url": "https://agentsdraw.com/mcp?from=mcp-registry" }]
+}

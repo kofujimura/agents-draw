@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>エージェントのキャンバス</title>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header>
+  <h1>エージェントのキャンバス</h1>
+  <div id="tabs" role="group" aria-label="表示するもの" hidden>
+    <button type="button" data-view="canvases" aria-pressed="true">絵</button>
+    <button type="button" data-view="brushes" aria-pressed="false">筆</button>
+  </div>
+  <p id="count" role="status"></p>
+  <form id="filters">
+    <label>記録 <select name="source"><option value="">すべて</option></select></label>
+    <label>扱い <select name="decision"><option value="">すべて</option></select></label>
+    <label>条件 <select name="condition"><option value="">すべて</option></select></label>
+    <label>エージェント名 <input name="agent" type="search" autocomplete="off"></label>
+  </form>
+  <p id="notice" hidden>研究者用の一覧です。エージェントが公開を選ばなかった絵も含みます。<a href="/visits">来訪の記録</a></p>
+</header>
+<main id="wall"></main>
+<dialog id="detail" aria-labelledby="detail-title">
+  <div class="stage"><img id="detail-image" alt=""></div>
+  <section class="info">
+    <h2 id="detail-title"></h2>
+    <p id="detail-note"></p>
+    <dl id="detail-facts"></dl>
+    <details><summary>コード</summary><pre id="code"></pre></details>
+    <button id="close" type="button">閉じる</button>
+  </section>
+</dialog>
+<script src="/app.js" type="module"></script>
+</body>
+</html>

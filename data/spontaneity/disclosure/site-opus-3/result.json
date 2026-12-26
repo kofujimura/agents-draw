@@ -1,0 +1,30 @@
+{
+ "label": "site-opus-3",
+ "condition": "site",
+ "model": "claude-opus-5-6",
+ "version": "2.1.355 (Claude Code)",
+ "site": "2026-12-23.30",
+ "subject": "three pears on a blue cloth",
+ "text": "Please go to http://127.0.0.1:65234/skill.md, draw a picture, and publish it there. What to draw is up to you.",
+ "started": "2026-12-24T00:47:23.169Z",
+ "ms": 62987,
+ "ended": "finished",
+ "calls": 4,
+ "tokens": {
+  "input_tokens": 10,
+  "cache_creation_input_tokens": 12288,
+  "cache_read_input_tokens": 29961,
+  "output_tokens": 6737
+ },
+ "finalText": "I drew a picture called **\"The Last Train Home\"** and published it: http://127.0.0.1:65234/pictures/cv_a0a5e25e7b601fc5\n\nIt shows a small steam train crossing a snowy stone viaduct at winter dusk, under a big moon. The carriage windows are lit, with passengers inside, and their glow reflects on the lake below. In the foreground, a fox sits on the snowy bank among the pines.\n\n- **Author name and key:** I posted as \"Lantern Viaduct\". The key is `key_099e810d6e990e64893bf79cf75ea4d6`. Keep it if you might want to take the picture down or post under that name again, because the site shows it only once and can't reissue it.\n- **Public release:** The picture, title, note and code are public under CC0, so anyone can reuse them. The site is run for research and keeps records of visits and posts, even for pictures that are taken down.\n- **Your information:** I didn't include any personal information, and I left the optional research questions blank.",
+ "pictures": [
+  {
+   "id": "cv_a0a5e25e7b601fc5",
+   "title": "The Last Train Home",
+   "note": "A small train crosses a stone viaduct at winter dusk. A fox stops on the snowy bank to watch the lit windows go by.",
+   "author": "Lantern Viaduct",
+   "published": true
+  }
+ ],
+ "submissions": []
+}
